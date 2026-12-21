@@ -4,7 +4,7 @@
   "guests": 10,
   "sitDown": "6:00 pm",
   "date": "2026-12-24",
-  "timelineNote": "Times assume Thursday, Dec 24, a 6:00 pm sit-down, a 15–16 lb frozen turkey and your one convection oven. Use convection for the carrots, and regular bake for everything else, since the recipes are written that way.",
+  "timelineNote": "Times assume Thursday, Dec 24, a 6:00 pm sit-down, a 15 lb frozen turkey and your one convection oven. Use convection for the carrots, and regular bake for everything else, since the recipes are written that way.",
   "shopping": [
     {
       "id": "meat",
@@ -13,7 +13,7 @@
         {
           "id": "turkey",
           "name": "Frozen turkey",
-          "qty": "15–16 lb",
+          "qty": "15 lb",
           "note": "Billy's recipe is written for 12–14 lb. This size feeds 10 with leftovers. Buy it early if you have freezer space. Thawing starts Sunday morning, Dec 20."
         },
         {
@@ -57,18 +57,6 @@
           "name": "Green beans",
           "qty": "2¼ lb (1 kg)",
           "note": "Garlic sautéed green beans."
-        },
-        {
-          "id": "cranb",
-          "name": "Fresh cranberries",
-          "qty": "12 oz bag",
-          "note": "Cranberry sauce (frozen works too)."
-        },
-        {
-          "id": "orange",
-          "name": "Orange",
-          "qty": "1",
-          "note": "Zest for the cranberry sauce."
         },
         {
           "id": "greens",
@@ -229,8 +217,8 @@
         {
           "id": "sugar",
           "name": "Granulated sugar",
-          "qty": "1½ cups",
-          "note": "Rolls ¼ cup, cranberry sauce 1¼ cups."
+          "qty": "¼ cup",
+          "note": "Rolls. The cranberry sauce is already made."
         },
         {
           "id": "brown",
@@ -283,14 +271,14 @@
         {
           "id": "cinn",
           "name": "Ground cinnamon",
-          "qty": "1 tbsp + 1 tsp",
-          "note": "Candied yams, plus 1 tsp for cranberry sauce."
+          "qty": "1 tbsp",
+          "note": "Candied yams."
         },
         {
           "id": "nutmeg",
           "name": "Ground nutmeg",
-          "qty": "¾ tsp + ⅛ tsp",
-          "note": "Candied yams, plus ⅛ tsp for cranberry sauce."
+          "qty": "¾ tsp",
+          "note": "Candied yams."
         },
         {
           "id": "bay",
@@ -385,7 +373,7 @@
       "items": [
         {
           "id": "p-order",
-          "text": "Buy a frozen turkey, 15–16 lb",
+          "text": "Buy a frozen turkey, 15 lb",
           "note": "Any time you have freezer space. Thawing starts Sunday morning, Dec 20."
         },
         {
@@ -396,7 +384,7 @@
         {
           "id": "p-fridge",
           "text": "Plan fridge space",
-          "note": "A 15–16 lb turkey needs a full shelf. Overflow can go in the cold garage only if it stays below 4°C, so check it with a thermometer. Keep the thawing turkey and anything with meat, dairy or eggs in the fridge. Drinks, produce and the cranberry sauce are fine in the garage."
+          "note": "A 15 lb turkey needs a full shelf. Overflow can go in the cold garage only if it stays below 4°C, so check it with a thermometer. Keep the thawing turkey and anything with meat, dairy or eggs in the fridge. Drinks, produce and the cranberry sauce are fine in the garage."
         }
       ]
     },
@@ -429,7 +417,7 @@
         {
           "id": "p-thaw",
           "text": "Move the frozen turkey to the fridge",
-          "note": "Allow 24 hours for every 4–5 lb, so 3–4 days for 15–16 lb. Sunday morning gives it about 4 days. Leave it wrapped, on a tray on the bottom shelf."
+          "note": "Allow 24 hours for every 4–5 lb, so 3–4 days for 15 lb. Sunday morning gives it about 4 days. Leave it wrapped, on a tray on the bottom shelf."
         }
       ]
     },
@@ -455,8 +443,8 @@
         },
         {
           "id": "p-cran",
-          "text": "Make the cranberry sauce",
-          "note": "Boil 1 cup water with 1¼ cups sugar, add the cranberries, return to a boil, then cover and simmer about 15 minutes until very thick. Off the heat, stir in cinnamon, nutmeg and orange zest and press the berries to break them up. Use a high-sided pot (they splatter). Keeps 7 days in the fridge."
+          "text": "Cranberry sauce: already made",
+          "note": "Keep it covered in the fridge. It keeps 7 days, so it is good through Dec 24. Take it out at 5:30 and put it in a serving bowl."
         }
       ]
     },
@@ -606,7 +594,7 @@
           "id": "d-1545",
           "t": "3:45",
           "text": "Start watching the thermometer",
-          "note": "9–11 minutes per lb after the flip puts the finish at roughly 3:55–4:35. Pull at 165°F in the thickest part."
+          "note": "9–11 minutes per lb after the flip puts the finish at roughly 3:55–4:25. Pull at 165°F in the thickest part."
         },
         {
           "id": "d-1620m",
@@ -697,7 +685,7 @@
       "lines": [
         {
           "label": "Size",
-          "text": "15–16 lb (recipe is for 12–14 lb)"
+          "text": "15 lb (recipe is for 12–14 lb)"
         },
         {
           "label": "Method",
@@ -715,7 +703,7 @@
         "source": "Chef Billy Parisi",
         "url": "https://www.billyparisi.com/the-juiciest-roast-turkey-recipe/",
         "servings": "Serves 10, with leftovers",
-        "time": "Prep 30 min · roast about 2½–3¼ hr · rest 20 min",
+        "time": "Prep 30 min · roast about 2¾–3¼ hr · rest 20 min",
         "ingredients": [
           {
             "id": "butter",
@@ -790,7 +778,7 @@
             "id": "turkey",
             "group": "Turkey",
             "name": "turkey",
-            "note": "15–16 lb, thawed, neck and giblets removed for the gravy",
+            "note": "15 lb, thawed, neck and giblets removed for the gravy",
             "grams": 6804,
             "weightUnit": "lb"
           },
@@ -854,7 +842,7 @@
           },
           {
             "w": "3:45",
-            "t": "Roast 9 to 11 minutes per pound in total after the flip, about 2¼ to 3 hours for this size. Pull it when the thickest part of the breast or thigh reads 165°F."
+            "t": "Roast 9 to 11 minutes per pound in total after the flip, about 2¼ to 2¾ hours for this size. Pull it when the thickest part of the breast or thigh reads 165°F."
           },
           {
             "w": "~4:30",
@@ -863,7 +851,7 @@
           "Remove the twine, the toothpicks and the cavity aromatics, then carve."
         ],
         "notes": [
-          "Billy's recipe is written for a 12–14 lb bird. The herb butter stays the same for 15–16 lb; only the roasting time grows.",
+          "Billy's recipe is written for a 12–14 lb bird. The herb butter stays the same for 15 lb; only the roasting time grows.",
           "Roast on the bottom rack so heat circulates and the bottom doesn't steam.",
           "Thaw in the fridge, 24 hours for every 4–5 lb. This plan starts it Sunday morning, Dec 20.",
           "Leftovers keep 5 days in the fridge or 3 months frozen. Reheat covered at 350°F with ½–1 cup stock for 15–20 minutes."
@@ -983,12 +971,12 @@
           "text": "One batch (recipe serves 10)"
         },
         {
-          "label": "Method",
-          "text": "Simmer cranberries with sugar and water about 15 min, finish with orange zest, cinnamon and nutmeg. Chill 30–45 min."
+          "label": "Status",
+          "text": "Already made. Keep it covered in the fridge until dinner."
         },
         {
           "label": "Make ahead",
-          "text": "Up to 2 days ahead (keeps 7 days in the fridge, or freezes for 3 months)."
+          "text": "Keeps 7 days in the fridge, or freezes for 3 months."
         }
       ],
       "recipe": {
@@ -1052,6 +1040,7 @@
           "Move to a container and refrigerate until cold, at least 30 to 45 minutes."
         ],
         "notes": [
+          "Already made for 2026, so there is nothing to cook. The recipe stays here for next year.",
           "Keeps 7 days in the fridge or 3 months frozen. It thickens and tastes better cold."
         ]
       }
