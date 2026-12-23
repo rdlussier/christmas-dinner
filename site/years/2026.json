@@ -466,12 +466,7 @@
         {
           "id": "p-rolldough",
           "text": "Rolls, around 5:30 pm: make both batches of dough, one after the other",
-          "note": "About 15 minutes each in the stand mixer. Cover and let them rise until doubled, 1–2 hours."
-        },
-        {
-          "id": "p-rollshape",
-          "text": "Rolls, around 7:30 pm: shape and refrigerate",
-          "note": "14–16 balls per batch in a greased 9×13 pan. Cover tightly and refrigerate. Sally allows up to about 15 hours, so don't shape them earlier than this."
+          "note": "About 15 minutes each in the stand mixer. Let each rise about 1 hour in a greased, covered bowl, then punch it down, cover the bowl tightly and refrigerate overnight. Don't shape them tonight. You need fridge space for two large bowls."
         },
         {
           "id": "p-gib",
@@ -516,10 +511,10 @@
           "note": "Add the stock slowly. Stop when the bread is moist but not soggy. You may need up to 1 more cup, since bought cubes are drier and there are no mushrooms."
         },
         {
-          "id": "d-1015",
-          "t": "10:15",
-          "text": "Rolls out of the fridge. Keep them covered and let them rise on the counter",
-          "note": "1–2 hours, until puffy. They go in the oven at 12:15."
+          "id": "d-1000",
+          "t": "10:00",
+          "text": "Rolls: take the dough out of the fridge, shape it and let it rise on the counter",
+          "note": "Divide each batch into 14–16 balls and arrange them in a greased 9×13 pan. Cover tightly. Cold dough rises slowly, so allow about 2 hours, until puffy. They go in the oven at 12:15."
         },
         {
           "id": "d-1030",
@@ -1672,7 +1667,7 @@
         },
         {
           "label": "Make ahead",
-          "text": "Shape on the evening of Dec 23 and refrigerate overnight. Out of the fridge at 10:15, bake at 12:15, warm just before dinner."
+          "text": "Make the dough on Dec 23 and refrigerate it overnight. Shape it at 10:00 on Dec 24, let it rise about 2 hours, bake at 12:15, warm just before dinner."
         }
       ],
       "recipe": {
@@ -1760,16 +1755,16 @@
           "Add {sugar:rest} sugar, {egg} egg, {butter} softened butter, {salt} salt and {flour:1 cup} flour. Mix on low speed.",
           "Add {flour:rest} flour and mix on medium until the dough pulls away from the sides of the bowl. Only if it is too sticky, add more flour a tablespoon at a time.",
           "Knead 5 minutes by mixer or by hand, until soft and slightly tacky. A poke should spring back slowly.",
-          "Put the dough in a greased bowl, turn it to coat, cover and let it rise 1 to 2 hours, until doubled.",
+          "Put the dough in a greased bowl, turn it to coat, cover and let it rise about 1 hour. Punch it down, cover the bowl tightly and refrigerate overnight, up to about 15 hours.",
           "Grease a 9×13-inch pan.",
           {
-            "w": "7:30 pm",
-            "t": "Punch down the dough. Divide it into 14 to 16 pieces and shape each into a smooth ball. Arrange them in the pan."
+            "w": "Dec 24, 10:00",
+            "t": "Take the dough out of the fridge. Divide it into 14 to 16 pieces and shape each into a smooth ball. Arrange them in the pan."
           },
-          "Cover tightly and refrigerate overnight, up to about 15 hours.",
+          "Cover the pan tightly.",
           {
             "w": "10:15",
-            "t": "Take the pans out, keep them covered, and let the rolls rise on the counter 1–2 hours, until puffy."
+            "t": "Let the covered rolls rise on the counter about 2 hours, until puffy. Cold dough rises slowly."
           },
           "When the carrots come out, let the oven drop to 350°F, with a rack in a lower position.",
           {
@@ -1784,7 +1779,7 @@
         ],
         "notes": [
           "Amounts are for one batch. Sally advises against doubling, so make the batch twice.",
-          "Shaped the evening before and refrigerated, as Sally's notes allow, then baked at midday while the oven is free."
+          "The dough is made on Dec 23 and refrigerated overnight, then shaped on Dec 24 and baked at midday while the oven is free."
         ]
       }
     },
