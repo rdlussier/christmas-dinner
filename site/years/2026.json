@@ -37,8 +37,8 @@
         {
           "id": "sweetpot",
           "name": "Sweet potatoes or yams",
-          "qty": "3 lb",
-          "note": "Candied yams at 1.5×."
+          "qty": "4 lb",
+          "note": "Candied yams, the base recipe."
         },
         {
           "id": "yukon",
@@ -146,7 +146,7 @@
           "id": "butter",
           "name": "Unsalted butter",
           "qty": "4 lb (16 sticks)",
-          "note": "About 12 sticks go into recipes: herb butter 4, mashed potatoes about 3, yams 2¼, rolls 1½, stuffing 1. The rest covers the table and an optional 1–2 tbsp in the gravy."
+          "note": "About 11 sticks go into recipes: herb butter 4, mashed potatoes about 3, yams 1½, rolls 1½, stuffing 1. The rest covers the table and an optional 1–2 tbsp in the gravy."
         },
         {
           "id": "milk",
@@ -223,8 +223,8 @@
         {
           "id": "brown",
           "name": "Light brown sugar",
-          "qty": "2½ cups + 2 tbsp packed",
-          "note": "Candied yams at 1.5×."
+          "qty": "1¾ cups packed",
+          "note": "Candied yams."
         },
         {
           "id": "honey",
@@ -235,7 +235,7 @@
         {
           "id": "vanilla",
           "name": "Vanilla extract",
-          "qty": "1 tbsp",
+          "qty": "2 tsp",
           "note": "Candied yams."
         },
         {
@@ -271,13 +271,13 @@
         {
           "id": "cinn",
           "name": "Ground cinnamon",
-          "qty": "1 tbsp",
+          "qty": "2 tsp",
           "note": "Candied yams."
         },
         {
           "id": "nutmeg",
           "name": "Ground nutmeg",
-          "qty": "¾ tsp",
+          "qty": "½ tsp",
           "note": "Candied yams."
         },
         {
@@ -342,7 +342,7 @@
           "id": "dishes",
           "name": "13×9 baking dishes",
           "qty": "4",
-          "note": "Stuffing, yams (3 lb is a lot for one dish, so use a deeper dish or split it), and one per batch of rolls."
+          "note": "Stuffing, yams (one deep 13×9 dish, as in the recipe), and one per batch of rolls."
         },
         {
           "id": "sheet",
@@ -1205,7 +1205,7 @@
       "lines": [
         {
           "label": "Size",
-          "text": "1.5× (recipe serves 8)"
+          "text": "One batch, the recipe as written (serves 8)"
         },
         {
           "label": "Method",
@@ -1222,50 +1222,50 @@
         "title": "Candied yams",
         "source": "Chef Billy Parisi",
         "url": "https://www.billyparisi.com/delicious-candied-yams-recipe/",
-        "servings": "Serves 12 (1.5× the recipe)",
+        "servings": "Serves 8",
         "time": "Prep 10 min · bake 1 hr 30 min",
         "ingredients": [
           {
             "id": "yams",
             "name": "yams or sweet potatoes",
             "note": "peeled, cut in thick slices",
-            "grams": 1361,
+            "grams": 1814,
             "weightUnit": "lb"
           },
           {
             "id": "butter",
             "name": "unsalted butter",
-            "note": "2¼ sticks",
-            "ml": 281.25,
-            "grams": 255
+            "note": "1½ sticks",
+            "ml": 187.5,
+            "grams": 170
           },
           {
             "id": "sugar",
             "name": "light brown sugar",
             "note": "packed",
-            "ml": 656.25,
-            "grams": 559,
+            "ml": 437.5,
+            "grams": 372,
             "estimated": true
           },
           {
             "id": "vanilla",
             "name": "vanilla extract",
-            "ml": 15,
-            "grams": 13,
+            "ml": 10,
+            "grams": 9,
             "estimated": true
           },
           {
             "id": "cinnamon",
             "name": "ground cinnamon",
-            "ml": 15,
-            "grams": 8,
+            "ml": 10,
+            "grams": 5,
             "estimated": true
           },
           {
             "id": "nutmeg",
             "name": "ground nutmeg",
-            "ml": 3.75,
-            "grams": 2,
+            "ml": 2.5,
+            "grams": 1.5,
             "estimated": true
           },
           {
@@ -1281,7 +1281,7 @@
           },
           "In a medium pot over low heat, melt {butter} butter with {sugar} brown sugar, {vanilla} vanilla, {cinnamon} cinnamon, {nutmeg} nutmeg and a pinch of salt. Whisk until smooth.",
           "Pour the mixture over the yams and toss until every slice is coated.",
-          "Spread in a deep 13×9-inch baking dish and cover tightly with foil. This much is a lot for one dish, so use a deep one or split it between two.",
+          "Spread in a deep 13×9-inch baking dish and cover tightly with foil.",
           {
             "w": "2:30 pm",
             "t": "Bake covered for 45 minutes."
@@ -1301,7 +1301,7 @@
           }
         ],
         "notes": [
-          "Follows Billy's recipe card: 45 minutes covered, stir, then 45 minutes uncovered. A full 1.5× batch may need a few extra minutes, so check that the slices are very tender.",
+          "Follows Billy's recipe card: 45 minutes covered, stir, then 45 minutes uncovered. Check that the slices are very tender.",
           "Made the day before, on Dec 23. Keeps 5 days in the fridge. Does not freeze well."
         ]
       }
