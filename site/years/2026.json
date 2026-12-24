@@ -466,7 +466,7 @@
         {
           "id": "p-rolldough",
           "text": "Rolls, around 5:30 pm: make both batches of dough, one after the other",
-          "note": "About 15 minutes each in the stand mixer. Let each rise about 1 hour in a greased, covered bowl, then punch it down, cover the bowl tightly and refrigerate overnight. Don't shape them tonight. You need fridge space for two large bowls."
+          "note": "About 15 minutes each in the stand mixer. Let each rise 1–2 hours in a greased, covered bowl, until doubled, then cover the bowl tightly and refrigerate overnight (up to about 15 hours). Don't shape them tonight. You need fridge space for two large bowls."
         },
         {
           "id": "p-gib",
@@ -505,22 +505,28 @@
       "day": true,
       "items": [
         {
+          "id": "d-0900",
+          "t": "9:00",
+          "text": "Rolls: take the dough out of the fridge and let it rise, covered, on the counter",
+          "note": "Sally's make-ahead method: after the overnight chill, give the dough about 2 hours on the counter to finish rising. You shape it at 11:00."
+        },
+        {
           "id": "d-0930",
           "t": "9:30",
           "text": "Stuffing: brown the sausage, sauté the vegetables, mix with bread, herbs, stock and eggs",
           "note": "Add the stock slowly. Stop when the bread is moist but not soggy. You may need up to 1 more cup, since bought cubes are drier and there are no mushrooms."
         },
         {
-          "id": "d-1000",
-          "t": "10:00",
-          "text": "Rolls: take the dough out of the fridge, shape it and let it rise on the counter",
-          "note": "Divide each batch into 14–16 balls and arrange them in a greased 9×13 pan. Cover tightly. Cold dough rises slowly, so allow about 2 hours, until puffy. They go in the oven at 12:15."
-        },
-        {
           "id": "d-1030",
           "t": "10:30",
           "text": "Stuffing into the oven at 350°F",
           "note": "Turn the oven on to 350°F at 10:10. Covered for 25 minutes, then uncovered for about 20."
+        },
+        {
+          "id": "d-1100",
+          "t": "11:00",
+          "text": "Rolls: shape them and let them rise a second time",
+          "note": "Punch down each batch and divide it into 14–16 balls, about 55–60 g each. Arrange them in a greased 9×13 pan, cover tightly and let them rise about 1 hour, until puffy. They go in the oven at 12:15."
         },
         {
           "id": "d-1145",
@@ -587,9 +593,9 @@
         },
         {
           "id": "d-1545",
-          "t": "3:45",
+          "t": "3:30",
           "text": "Start watching the thermometer",
-          "note": "9–11 minutes per lb after the flip puts the finish at roughly 3:55–4:25. Pull at 165°F in the thickest part."
+          "note": "Billy's card says 90 minutes to 2 hours after the flip, while 9–11 minutes per lb works out to roughly 3:55–4:25 for 15 lb. Check early and pull at 165°F in the thickest part. A finished turkey holds up to 90 minutes wrapped in foil."
         },
         {
           "id": "d-1620m",
@@ -1667,7 +1673,7 @@
         },
         {
           "label": "Make ahead",
-          "text": "Make the dough on Dec 23 and refrigerate it overnight. Shape it at 10:00 on Dec 24, let it rise about 2 hours, bake at 12:15, warm just before dinner."
+          "text": "Make the dough on Dec 23 and refrigerate it overnight. On Dec 24 take it out at 9:00 to rise, shape it at 11:00, let it rise about 1 hour, bake at 12:15, warm just before dinner."
         }
       ],
       "recipe": {
@@ -1755,17 +1761,17 @@
           "Add {sugar:rest} sugar, {egg} egg, {butter} softened butter, {salt} salt and {flour:1 cup} flour. Mix on low speed.",
           "Add {flour:rest} flour and mix on medium until the dough pulls away from the sides of the bowl. Only if it is too sticky, add more flour a tablespoon at a time.",
           "Knead 5 minutes by mixer or by hand, until soft and slightly tacky. A poke should spring back slowly.",
-          "Put the dough in a greased bowl, turn it to coat, cover and let it rise about 1 hour. Punch it down, cover the bowl tightly and refrigerate overnight, up to about 15 hours.",
+          "Put the dough in a greased bowl, turn it to coat, cover and let it rise 1 to 2 hours, until doubled. Cover the bowl tightly and refrigerate overnight, up to about 15 hours.",
+          {
+            "w": "Dec 24, 9:00",
+            "t": "Take the bowl out of the fridge and let the dough rise, covered, on the counter for about 2 hours."
+          },
           "Grease a 9×13-inch pan.",
           {
-            "w": "Dec 24, 10:00",
-            "t": "Take the dough out of the fridge. Divide it into 14 to 16 pieces and shape each into a smooth ball. Arrange them in the pan."
+            "w": "11:00",
+            "t": "Punch down the dough. Divide it into 14 to 16 pieces and shape each into a smooth ball. Arrange them in the pan."
           },
-          "Cover the pan tightly.",
-          {
-            "w": "10:15",
-            "t": "Let the covered rolls rise on the counter about 2 hours, until puffy. Cold dough rises slowly."
-          },
+          "Cover the pan tightly and let the rolls rise about 1 hour, until puffy.",
           "When the carrots come out, let the oven drop to 350°F, with a rack in a lower position.",
           {
             "w": "12:15",
