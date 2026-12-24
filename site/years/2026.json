@@ -73,8 +73,8 @@
         {
           "id": "dcran",
           "name": "Dried cranberries",
-          "qty": "⅔ cup",
-          "note": "Apple spinach salad."
+          "qty": "1⅔ cups",
+          "note": "Stuffing 1 cup, apple spinach salad ⅔ cup."
         },
         {
           "id": "ronion",
@@ -1120,6 +1120,14 @@
             "estimated": true
           },
           {
+            "id": "dcran",
+            "name": "dried cranberries",
+            "note": "added dry",
+            "ml": 250,
+            "grams": 120,
+            "estimated": true
+          },
+          {
             "id": "sage",
             "name": "fresh sage",
             "note": "chopped",
@@ -1177,7 +1185,7 @@
           },
           "Melt {butter:rest} butter in the same pan and cook {onion} onions for 4 to 5 minutes.",
           "Add {celery} celery stalks and {garlic} garlic cloves and cook 4 to 5 minutes, until the celery is tender.",
-          "Put the vegetables, sausage and dried bread cubes in a large bowl.",
+          "Put the vegetables, sausage, dried bread cubes and {dcran} dried cranberries in a large bowl. The cranberries go in dry and plump up in the stock.",
           "Gently mix in {sage} sage, {rosemary} rosemary, {thyme} thyme, and salt and pepper.",
           "Pour in {stock} chicken stock a little at a time, mixing gently. Stop once the bread is moist but not soggy. Bought cubes and no mushrooms make it drier, so you may need up to 1 more cup.",
           "Stir in {eggs} whisked eggs.",
@@ -1197,6 +1205,7 @@
         ],
         "notes": [
           "Made without the 2 cups of cremini mushrooms in Billy's recipe, so the mushroom step is left out.",
+          "Dried cranberries are an addition to Billy's recipe, so the stock may need to run toward the extra cup.",
           "Uses store-bought dried bread cubes, so there's no drying step.",
           "Taste the mixture before the eggs go in and adjust the seasoning.",
           "Keeps 4 days in the fridge or 3 months frozen."
